@@ -4,7 +4,7 @@ section: Essays
 layout: page
 ---
 
-### ARTH 2120 ... | University of Guelph | Assignment Description here
+### ARTH 2120: Intro Art Institutions | University of Guelph
 By Amir Benkelai
 
 <div>

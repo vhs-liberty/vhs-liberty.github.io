@@ -3,7 +3,7 @@ title: "How the Violence of the Slavery Institute Found in Frederick Douglass’
 section: Essays
 layout: page
 ---
-### ENGL 2080 ... | University of Guelph | Assignment Description here
+### ENGL 2080: Foundations: Lit Scholarship | University of Guelph
 
 By Amir Benkelai
 

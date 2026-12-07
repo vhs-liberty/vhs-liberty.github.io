@@ -3,7 +3,7 @@ title: "Comparing Brown’s Duplex Form with Brim-Bell’s Take Using Hoelzer’
 section: Essays
 layout: page
 ---
-### ENGL 2380 Reading Poetry | University of Guelph | Exploring the duplex form of poetry created by Jericho Brown
+### ENGL 2380: Reading Poetry | University of Guelph
 
 By Amir Benkelai
 
@@ -18,7 +18,6 @@ Brim-Bell’s *Duplex: Black Mamas Praying* shifts the form, with the obvious ch
 
 Henceforth, through pairing the two duplex poems with a shift in the form, the blend of Western and Black poetics produces an intimate connection between Black/queer folk and the reader (Brown; Hoelzer). Then, through the sonnet’s metaphorical nature and the blues plain stating of struggle, sex, and/or despair, all together produces an exploration of Hoelzer’s “critical hope” idea, framing the struggles and despair of Black/queer communities as one of not necessarily negativity only, but also one of compassion and hope, the latter highlighted by the form itself (Academy of American Poets; Hoelzer).
 
-
 **Works Cited**
 
 Academy of American Poets. “Blues Poem | Academy of American Poets.” *Poets.org*, Academy of American Poets, poets.org/glossary/blues-poem. Accessed 2 Dec. 2024.
@@ -31,4 +30,3 @@ Brown, Jericho. “Invention.” *Poetryfoundation*, The Poetry Foundation, 18 M
 Hoelzer, Kaitlin. ""A Poem Is a Gesture toward Home": Formal Plurality and Black/Queer Critical Hope in Jericho Brown's Duplex Form." *MELUS: Multi-Ethnic Literature of the U.S*., vol. 48 no. 4, 2023, p. 53-74. *Project MUSE*, https://muse.jhu.edu/article/922578
 
 Brown, Jericho. “Duplex.” *The Tradition*, Copper Canyon Press, 2019, p. 27.
-

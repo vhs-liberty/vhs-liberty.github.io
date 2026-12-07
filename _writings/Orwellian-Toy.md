@@ -3,7 +3,7 @@ title: "The Orwellian Toy & Surveillance of Children Modelled Through George Orw
 section: Essays
 layout: page
 ---
-### ENGL 2130 ... | University of Guelph | Assignment Description here
+### ENGL 2130: Literature and Social Change | University of Guelph
 
 By Amir Benkelai
 
