@@ -30,17 +30,17 @@ defining the START button */
 
 /* customising/styling the "START" button */
     a:h1 {
-        color: #f1f1f1;
+        color: #f3f3f3;
         text-decoration: none;
     }
 
     a {
-        color:  #f1f1f1;
+        color:  #f3f3f3;
         text-decoration: none;
     }
 
     a:visited {
-        color: #f1f1f1;
+        color: #f3f3f3;
         text-decoration: none
     }
 
