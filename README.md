@@ -2,6 +2,6 @@ This GitHub repository supports the building of a personal portfolio website wit
 
 # License
 
-The code and markup language in this repository (layouts, templates, configuration, and styling) is released under the [MIT LICENSE](LICENSE)
+The code and markup language in this repository (layouts, templates, configuration, and styling) is released under the [MIT LICENSE](LICENSE).
 
-All content on the website, including essays, projects, etc., are  © 2026 Amir Benkelai, all rights reserved, except where otherwise noted. This content is not covered by the MIT License and may not be reproduced or reused without permission.
+All content on the website and written text in this repository, including essays, projects, etc., are  © 2026 Amir Benkelai, all rights reserved, except where otherwise noted. This content is not covered by the MIT License and may not be reproduced or reused without permission.
