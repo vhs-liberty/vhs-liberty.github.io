@@ -19,7 +19,7 @@
 # in the templates via {{ site.myvariable }}.
 
 title: <D\H>@Amir
-email: mokraneamir23@gmail.com
+email: amir2005.ben@gmail.com
 description: All content on the website, including essays, projects, etc., are  © 2026 Amir Benkelai, all rights reserved, except where otherwise noted. The code and markup language in the GitHub Repository is licensed under the MIT License. Site content not covered by the MIT License may not be reproduced or reused without permission. # this means to ignore newlines until "baseurl:"
 url: "https://vhs-liberty.github.io"
 baseurl: ""
