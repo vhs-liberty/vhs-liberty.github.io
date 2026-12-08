@@ -33,7 +33,7 @@ layout: page
 
 # The Weary Doors: A Story in Accessibility
 
-*picture here*
+![Picture of doors]({{ "/images/ds/excited.jpeg" | relative_url }})
 
 Oh my god yes! Like my DC motor has been breaking so badly.
 

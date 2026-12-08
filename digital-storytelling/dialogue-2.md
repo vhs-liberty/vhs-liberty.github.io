@@ -33,7 +33,7 @@ layout: page
 
 # The Weary Doors: A Story in Accessibility
 
-*picture here*
+![Picture of doors]({{ "/images/ds/neutral.jpeg" | relative_url }})
 
 Yeah like we're the only auto-swing doors for such a high traffic building.
 

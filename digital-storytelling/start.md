@@ -32,7 +32,7 @@ layout: page
 
 # The Weary Doors: A Story in Accessibility
 
-*picture here*
+![Picture of doors]({{ "/images/ds/neutral.jpeg" | relative_url }})
 
 What a long day!
 

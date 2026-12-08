@@ -33,7 +33,7 @@ layout: page
 
 # The Weary Doors: A Story in Accessibility
 
-*picture here*
+![Picture of doors]({{ "/images/ds/mobile.jpeg" | relative_url }})
 
 You know they should really add another set on the other end.
 

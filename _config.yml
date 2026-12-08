@@ -20,8 +20,9 @@
 
 title: <D\H>@Amir
 email: amir2005.ben@gmail.com
-description: All content on the website, including essays, projects, etc., are  © 2026 Amir Benkelai, all rights reserved, except where otherwise noted. The code and markup language in the GitHub Repository is licensed under the MIT License. Site content not covered by the MIT License may not be reproduced or reused without permission. # this means to ignore newlines until "baseurl:"
-url: "https://vhs-liberty.github.io"
+description: A growing leader and critical thinker in the fields of digital humanities, literary studies, and an experienced graphic designer, jekyll developer, and social media coordinator. This website is a portfolio of my work, including essays, projects, and other content that showcases my skills and expertise in these areas.
+footer_text: All content on the website, including essays, projects, etc., are  © 2026 Amir Benkelai, all rights reserved, except where otherwise noted. The code and markup language in the GitHub Repository is licensed under the MIT License. Site content not covered by the MIT License may not be reproduced or reused without permission. # this means to ignore newlines until "baseurl:"
+url: "amirbenkelai.com"
 baseurl: ""
 linkedin_username: amir-benkelai-3867362aa
 github_username:  vhs-liberty
