@@ -18,9 +18,9 @@
 # You can create any custom variable you would like, and they will be accessible
 # in the templates via {{ site.myvariable }}.
 
-title: <D/H>@Amir
+title: <D\H>@Amir
 email: mokraneamir23@gmail.com
-description: >- # this means to ignore newlines until "baseurl:"
+description: All content on the website, including essays, projects, etc., are  © 2026 Amir Benkelai, all rights reserved, except where otherwise noted. The code and markup language in the GitHub Repository is licensed under the MIT License. Site content not covered by the MIT License may not be reproduced or reused without permission. # this means to ignore newlines until "baseurl:"
 url: "https://vhs-liberty.github.io"
 baseurl: ""
 linkedin_username: amir-benkelai-3867362aa
