@@ -21,11 +21,7 @@ I have in the past used content management systems to make my websites, but I de
 
 **CSS & HTML Support:**
 <li>
-    <a href="https://www.w3schools.com/html/default.asp">I am citing the entirety of W3Schools' page on HTML to avoid creating a massive list of the various HTML tags I used W3Schools as a resource for.</a>
-</li>
-
-<li>
-    <a href="https://www.w3schools.com/css/default.asp">I am citing the entirety of W3Schools' page on CSS to avoid creating a massive list of the various CSS tags I used W3Schools as a resource for.</a>
+    <a href="https://www.w3schools.com/html/default.asp">I am citing the entirety of W3Schools' page on HTML to avoid creating a massive list of the various HTML tags and CSS attributes I used W3Schools as a resource for.</a>
 </li>
 
 <li>

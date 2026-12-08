@@ -59,6 +59,8 @@ text
 
 **Works Cited**
 
+Altman, Gerd. Open Glowing Door above Calm Water in a Surreal Blue Scene. *Pixabay*, 25 Dec. 2022, pixabay.com/illustrations/door-gate-gate-of-heaven-faith-7676969/. Accessed 8 Dec. 2026, Online image.25 December 2022
+
 AODA.ca. ‘Make Buildings and Spaces Accessible’.*Accessibility for Ontarians with Disabilities Act (AODA)*, 2008, www.aoda.ca/make-buildings-and-spaces-accessible/. Accessed 7 Dec. 2026.
 
 Automatic Door and Hardware. ‘How Do Automatic Doors Work - Everything You Need To Know’. *Automatic Door and Hardware*, Blogger, 5 Feb. 2019, blog.autodoorandhardware.com/2019/02/how-do-automatic-doors-work- everything.html. Accessed 7 Dec. 2026.
@@ -68,6 +70,10 @@ Automatic Door and Hardware. ‘How Do Automatic Doors Work - Everything You Nee
 Understanding the grep command to find errors stemming from missing or incorrect arguments in the code or markup.
 
 Canadian Door Automation Inc. ‘Push Buttons vs Motion Sensors’. *Canadian Door Automation Inc.*, 8 Sept. 2025, canadiandoorautomation.com/push-buttons- vs-motion-sensors/. Accessed 7 Dec. 2026.
+
+‘CSS Centering Images’. *W3schools.Com*, www.w3schools.com/css/css3_image_center.asp. Accessed 8 Dec. 2026.
+
+This article was used to centre the image in the digital story.
 
 ‘CSS Letter-Spacing Property’. *W3schools.Com*, www.w3schools.com/cssref/pr_text_letter-spacing.php. Accessed 7 Dec. 2026.
 

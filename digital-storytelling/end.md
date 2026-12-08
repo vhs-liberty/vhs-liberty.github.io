@@ -29,6 +29,24 @@ layout: page
         text-align: center;
     }
 
+/* From W3Schools.Com */
+    img {
+        display: block;
+        margin: auto;
+        width: 50%;
+    }
+
+/* added this part myself */
+    figcaption {
+        font-family: "Pixelify Sans", sans-serif;
+        font-size: 9pt;
+        text-align: center;
+    }
+
 </style>
 
 # THE END
+
+[RETURN TO START]({% link digital-storytelling/start.md %})
+
+[RETURN TO MAIN PAGE]({% link _digital-humanities/cts-3020/digital-story-on-accessibility.md %})
