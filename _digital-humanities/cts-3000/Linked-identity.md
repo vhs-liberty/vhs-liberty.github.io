@@ -4,7 +4,7 @@ section: "CTS 3000"
 layout: page
 ---
 
-## [The Piece](https://quantified-linkedin.carrd.co/)
+#### [Click Me](https://quantified-linkedin.carrd.co/)
 
 *Introduction*
 
@@ -28,7 +28,6 @@ Hence, coming to the end of this statement, I aimed to give form to my LinkedIn-
 
 Gillespie, Tarleton. “The Politics of ‘Platforms.’” *New Media & Society*, vol. 12, no. 3, Feb. 2
 
-Haggerty, Kevin D., and Richard V. Ericson. “The Surveillant Assemblage.” *British Journa
-of Sociology*, vol. 51, no. 4, Dec. 2000, pp. 605–22, https://doi.org/10.1080/00071310020015280.
+Haggerty, Kevin D., and Richard V. Ericson. “The Surveillant Assemblage.” *British Journal of Sociology*, vol. 51, no. 4, Dec. 2000, pp. 605–22, https://doi.org/10.1080/00071310020015280.
 
 LinkedIn. “LinkedIn Professional Community Policies.” *Www.linkedin.com*, www.linkedin.com/legal/professional-community-policies#be-trustworthy-policy. Accessed 8 Apr. 2025.

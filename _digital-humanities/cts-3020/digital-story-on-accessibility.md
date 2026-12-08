@@ -4,7 +4,7 @@ section: "CTS 3020"
 layout: page
 ---
 
-The final assignment of the CTS 3020 course is the drafting of a complete digital story following the submission of a draft. My digital story focuses on accessibility in terms of accessible doors. Press "START" below to begin.
+#### The final assignment of the CTS 3020 course is the drafting of a complete digital story following the submission of a draft. My digital story focuses on accessibility in terms of accessible doors. Press "START" below to begin.
 
 # [START]({% link digital-storytelling/start.md %})
 
@@ -68,6 +68,10 @@ Automatic Door and Hardware. ‘How Do Automatic Doors Work - Everything You Nee
 Understanding the grep command to find errors stemming from missing or incorrect arguments in the code or markup.
 
 Canadian Door Automation Inc. ‘Push Buttons vs Motion Sensors’. *Canadian Door Automation Inc.*, 8 Sept. 2025, canadiandoorautomation.com/push-buttons- vs-motion-sensors/. Accessed 7 Dec. 2026.
+
+‘CSS Letter-Spacing Property’. *W3schools.Com*, www.w3schools.com/cssref/pr_text_letter-spacing.php. Accessed 7 Dec. 2026.
+
+Understanding the letter-spacing to make the "START" button.
 
 ‘CSS Text-Align Property’. *W3schools.Com*, www.w3schools.com/cssreF/pr_text_text-align.php. Accessed 7 Dec. 2026.
 

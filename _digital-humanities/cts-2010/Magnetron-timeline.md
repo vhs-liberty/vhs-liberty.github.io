@@ -4,7 +4,8 @@ section: "CTS 2010"
 layout: page
 ---
 
-## An exploration of how the magnetron went from being developed for the sake of improving RADAR systems to now being in every household through the Microwave Oven, and the implications thereof.
+#### An exploration of how the magnetron went from being developed for the sake of improving RADAR systems to now being in every household through the Microwave Oven, and the implications thereof.
+
 By Amir Benkelai
 
 <div> 
@@ -17,23 +18,16 @@ On the brighter isle, I now have learnt a monumental event of the second world w
 
 To end this reflection, I would say I am happy with how it turned out despite the setbacks, but if given a second chance, I would lower the number of online articles by finding more time to read the books, even if they are decades old, as they contain more "substance" per se. I know where to go to improve, and am now knowledgeable of a historic event that changed the course of a very important war, and am also even more knowledgeable on the origins of the "elusive" magnetron.
 
-## Work Cited
+**Works Cited**
 
 Brittain, James E. “The Magnetron and the Beginnings of the Microwave Age.” *Physics Today*, vol. 38, no. 7, AIP Publishing, 1985, https://doi.org/10.1063/1.880982. Accessed 31 Jan. 2025.
 
-
 Conover, Emily. “1945: First Patent for the Microwave.” *Aps.org*, APS News, 1 Oct. 2015, www.aps.org/apsnews/2015/10/first-patent-for-microwave. Accessed 31 Jan. 2025.
-
 
 InnoSenT. “Innovative Radar Technology.” *Innosent.de*, www.innosent.de/en/radar/. Accessed 31 Jan. 2025.
 
-
-Radar Manufacturer.
-
 Richard Brownell. “The Tizard Mission: The Briefcase That Changed World War II.” *BoundaryStones.weta.org*, 24 Sept. 2015, boundarystones.weta.org/2015/09/24/tizard-mission-briefcase-changed-world-war-ii. Accessed 31 Jan. 2025.
 
-
-Saad, T. A., and Lincoln Library Massachusets Institute of Technology. “MIT Radiation Laboratory | MIT Lincoln Laboratory.” *Mit.edu*, 2019, www.ll.mit.edu/about/history/mit-radiation-laboratory. Accessed 31 Jan. 2025.
-
+Saad, T. A., and Lincoln Library Massachusets Institute of Technology. “MIT Radiation Laboratory.” *Mit.edu*, 2019, www.ll.mit.edu/about/history/mit-radiation-laboratory. Accessed 31 Jan. 2025.
 
 Zante, Helen J. Van. *The Microwave Oven*. Houghton Mifflin Company, 1973.

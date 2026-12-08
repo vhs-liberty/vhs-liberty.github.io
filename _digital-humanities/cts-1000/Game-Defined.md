@@ -3,7 +3,8 @@ title: "Keyword 'game': an OED etymological breakdown"
 section: "CTS 1000"
 layout: page
 ---
-## For the Final Project of CTS*1000, a short, 500 word analysis of keyword "game" is provided, showcasing the depth of such a simple noun.
+
+#### For the Final Project of CTS*1000, a short, 500 word analysis of keyword "game" is provided, showcasing the depth of such a simple noun.
 
 By Amir Benkelai
 
@@ -15,10 +16,10 @@ Past definition 1.2a, definitions II.6.a and II.13.a are of importance to unders
 
 Henceforth, contemporary understanding of “game” existed since civilization’s dawn.
 
-## Works Cited
+**Works Cited**
 
-Durkin, Philip. “Old English – an Overview.” Oed.com, Oxford English Dictionary, 2023, http://www.oed.com/discover/old-english-an-overview/. Accessed 20 Nov. 2024.
+Durkin, Philip. “Old English – an Overview.” *Oed.com*, Oxford English Dictionary, 2023, http://www.oed.com/discover/old-english-an-overview/. Accessed 20 Nov. 2024.
 
-Oxford English Dictionary. “Game, N. Meanings, Etymology and More | Oxford English Dictionary.” Oed.com, https://doi.org/10.1093//OED//3374114774. Oxford English Dictionary. Accessed 20 Nov. 2024.
+Oxford English Dictionary. “Game, N. Meanings, Etymology and More.” *Oed.com*, https://doi.org/10.1093//OED//3374114774. Oxford English Dictionary. Accessed 20 Nov. 2024.
 
-Stapczynski, Colin. “History of Chess | from Early Stages to Magnus.” Chess.com, Chess.com, 8 Sept. 2019, http://www.chess.com/article/view/history-of-chess. Accessed 20 Nov. 2024.
+Stapczynski, Colin. “History of Chess from Early Stages to Magnus.” *Chess.com*, Chess.com, 8 Sept. 2019, http://www.chess.com/article/view/history-of-chess. Accessed 20 Nov. 2024.

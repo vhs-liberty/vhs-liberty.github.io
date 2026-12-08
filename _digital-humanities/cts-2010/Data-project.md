@@ -3,10 +3,12 @@ title: "The Extent Visualized"
 section: "CTS 2010"
 layout: page
 ---
-## The second part to the [data project]({% link _digital-humanities/cts-2010/Magnetron-survey.md %}) that is a data vizualization and story.
+
+#### The second part to the [data project]({% link _digital-humanities/cts-2010/Magnetron-survey.md %}) that is a data vizualization and story.
+
 By Amir Benkelai
 
-## Reflection
+**Reflection**
 
 Following the blueprinting and analysis from my [previous post]({% link _digital-humanities/cts-2010/Magnetron-survey.md %}), I went ahead and visualized some of the data in a [conceptual style](https://www.britannica.com/art/conceptual-art) to yield the same answer I reached. Due to the low sample size, I was not able to get any sort of “basic” statistical item to work through Flourish and, since that failed, did not see the need to try it on Excel. I thought of maybe [cleaning up my data with python as first suggested]({% link _digital-humanities/cts-2010/Magnetron-survey.md %}) but then I had a lightbulb moment. [I went back to my previous post and realized I could use that framework for my visualization]({% link _digital-humanities/cts-2010/Magnetron-survey.md %}). Then, I gathered the data from those 3 key questions I explored but ran into another issue: how do I make the visualization in Minecraft? After a lot of creative thinking and not much writing down, plus a discussion with my classmates, a data visualization that would likely make a traditional data scientist gag was born.
 
@@ -98,7 +100,7 @@ div.gallery-item img {
   allowfullscreen>
 </iframe>
 
-## **World Download**
+### **World Download**
 
 [Download the world by clicking here](https://drive.google.com/file/d/1iGQqdxo9sNYeYdrlSWW6GfApPBGAb362/view?usp=sharing).
 

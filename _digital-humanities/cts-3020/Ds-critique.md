@@ -4,9 +4,9 @@ section: "CTS 3020"
 layout: page
 ---
 
-### Bridging the debates on digital stories: a critique of 3 digital stories from CNN's As Equals series.
+#### Bridging the debates on digital stories: a critique of 3 digital stories from CNN's As Equals series.
 
-#### *CONTENT WARNING: This article covers material, and links to sources, that can be triggering for certain audiences. Trigger warnings include rape, sexual assault, sexual content, abuse, torture, violence, domestic violence, and drugging.*
+***CONTENT WARNING: This article covers material, and links to sources, that can be triggering for certain audiences. Trigger warnings include rape, sexual assault, sexual content, abuse, torture, violence, domestic violence, and drugging.***
 
 By Amir Benkelai
 

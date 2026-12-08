@@ -4,7 +4,7 @@ section: "CTS 3000"
 layout: page
 ---
 
-## A criticism of Frédérick Madore's timeline "Hajj in Burkina Faso" part of the "Islam West Africa Collection".
+#### A criticism of Frédérick Madore's timeline "Hajj in Burkina Faso" part of the "Islam West Africa Collection".
 
 By Amir Benkelai
 

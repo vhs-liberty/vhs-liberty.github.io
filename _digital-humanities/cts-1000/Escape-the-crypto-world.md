@@ -3,16 +3,17 @@ title: "The Final Project: 'Escape the Crypto World'"
 section: "CTS 1000"
 layout: page
 ---
-### An exploration of the question "To what extent are low-income groups negatively impacted by the advent of "play-to-earn" video games?"
+#### An exploration of the question "To what extent are low-income groups negatively impacted by the advent of "play-to-earn" video games?"
+
 By Amir Benkelai
 
 The final project takes the form of a "Powerpoint Game", a byproduct of a short written essay (see below) that acted as a script with which the game itself could be designed.
 
 <iframe src="https://1drv.ms/p/c/640e72652a92eb3b/IQTerZn0ui0eTKfdfqIbe_m0ATx3Iq6jGD1dixrwc7Gk5nU?em=2&amp;wdAr=1.7792494481236203" width="476px" height="288px" frameborder="0" title="PowerPoint Viewer">This is an embedded <a target="_blank" href="https://office.com">Microsoft Office</a> presentation, powered by <a target="_blank" href="https://office.com/webapps">Office</a>.</iframe>
 
-#### Essay:
+### Essay
 
-## To What Extent are Low-Income Groups Negatively Impacted by the Advent of "Play-to-Earn" Video Games?
+To What Extent are Low-Income Groups Negatively Impacted by the Advent of "Play-to-Earn" Video Games?
 
 *What Are "Play-to-Earn" Video Games?*
 
@@ -34,15 +35,15 @@ In the context of PTE, there is an inherent financial motivation persuading play
 
 Therefore, coming to the end of this short essay, one final topic that needs to be brought up is how this side of PTEs play part in the broader question of Web3, the theoretical next step in the web following Web1 and Web2 (Banerjee, Anutosh, et al). As noted by a report from McKinsey & Company, “Web3 will nonetheless need to overcome continuing challenges, obstacles, and risks for both consumers and institutional participants before it can fully establish itself.” (Banerjee, Anutosh, et al).  Hence, there is a definitive need for play-to-earn video games to resolve their ability to exploit and bring harm to low-income groups before fully becoming mainstream, to the extent of “revolutionizing” the gaming industry.
 
-### Works Cited
+**Works Cited**
 
-Banerjee, Anutosh, et al. *Web3 beyond the Hype*. McKinsey & Company, Nov. 2022, metaverse-groups.io/wp-content/uploads/2022/11/web3-beyond-the-hype-vf.pdf. Accessed 15 Dec. 2024.
+Banerjee, Anutosh, et al. "Web3 beyond the Hype". *McKinsey & Company*, Nov. 2022, metaverse-groups.io/wp-content/uploads/2022/11/web3-beyond-the-hype-vf.pdf. Accessed 15 Dec. 2024.
 
 Bogost, Ian. “The Rhetoric of Video Games.” *The Ecology of Games: Connecting Youth, Games, and Learning*, edited by Katie Salen, The MIT Press, 2008, pp. 117–40, https://doi.org/10.1162/dmal.9780262693646.117. Accessed 15 Dec. 2024.
 
 Delic, Amelia J., and Paul H. Delfabbro. “Profiling the Potential Risks and Benefits of Emerging ‘Play to Earn’ Games: A Qualitative Analysis of Players’ Experiences with Axie Infinity.” *International Journal of Mental Health and Addiction*, vol. 22, Aug. 2022, https://doi.org/10.1007/s11469-022-00894-y.
 
- Kraken Learn Team. “What Are Play-To-Earn Crypto Games? | Learn How to Earn Crypto While Gaming.” *Kraken.com*, Kraken, 2023, www.kraken.com/learn/what-play-to-earn-crypto-games. Accessed 15 Dec. 2024.
+ Kraken Learn Team. “What Are Play-To-Earn Crypto Games?” *Kraken.com*, Kraken, 2023, www.kraken.com/learn/what-play-to-earn-crypto-games. Accessed 15 Dec. 2024.
 
 Kuo Siong Tan, Gordon. “Playing for Keeps: Digital Labor and Blockchain Precarity in Play-To-Earn Gaming.” *Geoforum*, vol. 151, May 2024, p. 104009, https://doi.org/10.1016/j.geoforum.2024.104009. Accessed 15 Dec. 2024.
 
@@ -52,10 +53,6 @@ Making a game on PowerPoint introduces a few interesting challenges, both techni
 
 Past these challenges, there were some ups and downs with the project. For instance, a lot of the design choices were a result of what worked best, since there was a limitation of what is available in the icons library, and what I was able to create. This is coupled with how a lot of the animations did feel lacking, but because there were not many options, the second-best thing had to be used. A key example of this is the lack of typewriting animation. However, some things that worked out great is the storyline, which felt rather connected, and the clear-cut goal for the player. The end game design was also reminiscent of early 2000s flash games, which I have found is common with PowerPoint made games, and as such is usually an end goal in terms of design when producing such products. This too then worked out well.
 
-
-
-
-
 All-together, the project has room for improvement to a “2.0 version”, where textures and more customizable documents should be introduced. The major technical issue here was PowerPoint, as I have little experience with the platform, having become more experienced with Keynote. Yet, since PowerPoint is far more popular, learning more about its abilities may prove useful. Henceforth, the technical and creative challenges of PowerPoint limitations and issues of graphic designing were made up for through a connected arc, and nostalgic 2000s form.
 
-### Word Count Total: 500 of the Reflection, approximately 900 for the essay/script, and approximately 200 words for the “To Whoever is Reading This” piece in the game. Together, this is 1600 words approximated.
+*Word Count Total: 500 of the Reflection, approximately 900 for the essay/script, and approximately 200 words for the “To Whoever is Reading This” piece in the game. Together, this is 1600 words approximated.*

@@ -4,7 +4,7 @@ section: "CTS 2010"
 layout: page
 ---
 
-### An exploration of microwave ovens beginning in 1955 and how it spread thereon.
+#### An exploration of microwave ovens beginning in 1955 and how it spread thereon.
 
 By Amir Benkelai
 
@@ -12,7 +12,7 @@ By Amir Benkelai
 <iframe src="https://www.google.com/maps/d/u/2/embed?mid=1jQc6AJtGvbpZ_EMidMqCh1HpW2cOQeM&ehbc=2E312F&noprof=1" width="640" height="480"></iframe>
 </div>
 
-As I discussed in previous posts, I am rather fascinated by the history of microwave ovens, once called "radaranges", and other older literature referring to them as the "electric oven" (Zante). So, it felt natural to pick up from the microwave in the timeline project, and map out the progression of where microwave ovens were sold. It turns out, this data is missing from all records, and the only existing remnant is this [website] (https://www.radarange.com/) a person made cataloging some of the more popular ovens of their times based on garage sale finds. For example Raytheon, who, after the first oven in 1947, went on to develop a [series of ovens under the label "Mark"] (https://www.radarange.com/), such as Mark V or Mark 50B, which were sold to restaurants and the likes (Radarange). Tappan would make the RL-1 in 1955, first in-wall oven, but it would be Amana's RR-1 from 1967 that kicks off the consumer market of the microwave oven (Radarange; Osepchuk, "A History of Microwave Heating Applications") . In the process, a series of magnetrons were produced, and continue to be created and expanded upon (Sasaki and Kase).
+As I discussed in previous posts, I am rather fascinated by the history of microwave ovens, once called "radaranges", and other older literature referring to them as the "electric oven" (Zante). So, it felt natural to pick up from the microwave in the timeline project, and map out the progression of where microwave ovens were sold. It turns out, this data is missing from all records, and the only existing remnant is this [website](https://www.radarange.com/) a person made cataloging some of the more popular ovens of their times based on garage sale finds. For example Raytheon, who, after the first oven in 1947, went on to develop a [series of ovens under the label "Mark"](https://www.radarange.com/), such as Mark V or Mark 50B, which were sold to restaurants and the likes (Radarange). Tappan would make the RL-1 in 1955, first in-wall oven, but it would be Amana's RR-1 from 1967 that kicks off the consumer market of the microwave oven (Radarange; Osepchuk, "A History of Microwave Heating Applications") . In the process, a series of magnetrons were produced, and continue to be created and expanded upon (Sasaki and Kase).
 
 The choice of map was, initially, to showcase where different models were engineered, and then sold. Unfortunately, I could not find this data anywhere, and thus only had headquarters and arbitrary locations from papers to work with. This turned the map into one that showcases how different places in the US and Japan worked together to making microwave ovens, with magnetron models that became better with each development. This led to a lackluster map in terms of data, as of the few papers, ads, and/or letters existing, little existed of location data. Thus, it could be argued that the map also displays the lack of data in microwave oven history studies, and to that extent the historical study of magnetron development. In terms of models, it was odd to discover that the ovens between 1947 and 1955, almost a decade, seemed eradicated from records aside from rare adverts, which do not have enough information to work with. All that remains, in regards to these models, is sparse online discussions, occasional mentions in articles, and sellers of "old" technology (I found the Mark 50B through [this bidding site](https://www.bid-on-equipment.com/restaurant-equipment/cooking-equipment/microwaves/140624~raytheon-mark-50b-microwave-transmitters-%28lot-of-2%29.htm)). No recent detailed historical document has been written on them with most sources dating to the 60s, 70s, and 80s, little is of recent times. [And with the turn of Raytheon into RTX](https://breakingdefense.com/2023/06/raytheon-is-now-rtx-heres-what-that-means-for-its-defense-arm/), it could be harder to access Raytheon's archives, assuming that, as a military company, they would be willing to give up such data. The only potential source of information on them is *The Creative Ordeal: The Story of Raytheon* by Otto J. Scott, except it is from 1974. If the first successful consumer microwave oven is from 1967, I do not think I will find much about following models. It may have recorded the Mark series, but I did not have the time to get my hands on it, and explore it thoroughly.
 
@@ -32,7 +32,7 @@ Altogether, the research for this map turned me into a microwave oven history ex
 
 If you want to learn more from the little that exists, I cite some of my guiding resources below for further reading. Below that is the actual works cited.
 
-**For Further Reading:**
+**For Further Reading**
 
 Archived Database of Magnetrons: [https://frank.pocnet.net/index.html](https://frank.pocnet.net/index.html).
 
@@ -42,7 +42,7 @@ The book *The Microwave Oven* by Helen J. Van Zante (1973).
 
 Growth of the Microwave Oven Industry in Japan by Tadashi Sasaki & Yoshihiro Kase, published in the Journal of Microwave Power, Volume 6, Issue 4, in 1971.
 
-## Work Cited
+**Works Cited**
 
 *All locations grabbed from respective Wikipedia Articles.*
 
@@ -52,10 +52,8 @@ Osepchuk, John M. “The History of the Microwave Oven: A Critical Review.” *I
 
 Radarange. “The Radarange Collection & Repair.” *Www.radarange.com*,www.radarange.com/. Accessed 14 Feb. 2025.
 
-
 Sasaki, Tadashi, and Yoshihiro Kase. “Growth of the Microwave Oven Industry in Japan.” *Journal of Microwave Power*, vol. 6, no. 4, Jan. 1971, pp. 283–90, https://doi.org/10.1080/00222739.1971.11688808. Accessed 8 Feb. 2022.
 
+Siegel, Peter H. “Microwaves Are Everywhere: ‘Ovens: From Magnetrons to Metamaterials.’” *IEEE Journal of Microwaves*, vol. 1, no. 2, Institute of Electrical and Electronics Engineers (IEEE), Apr. 2021, pp. 523–31, https://doi.org/10.1109/jmw.2021.3059745. Accessed 14 Feb. 2025.
 
-Siegel, Peter H. “Microwaves Are Everywhere: ‘Ovens: From Magnetrons to 	Metamaterials.’” *IEEE Journal of Microwaves*, vol. 1, no. 2, Institute of Electrical and Electronics Engineers (IEEE), Apr. 2021, pp. 523–31, https://doi.org/10.1109/jmw.2021.3059745. Accessed 14 Feb. 2025.
-
-Zante, Helen J. Van. The Microwave Oven. Houghton Mifflin Company, 1973.
+Zante, Helen J. Van. *The Microwave Oven*. Houghton Mifflin Company, 1973.

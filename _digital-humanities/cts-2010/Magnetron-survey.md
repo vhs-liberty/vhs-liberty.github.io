@@ -3,16 +3,17 @@ title: "To What Extent do CTS*2010 Students Think Microwave Ovens are Harmful?"
 section: "CTS 2010"
 layout: page
 ---
-## The first part to a data project that is a reflection on survey creation and plans for next-steps.
+
+#### The first part to a data project that is a reflection on survey creation and plans for next-steps.
 
 By Amir Benkelai
 
 Taking a bird’s eye view of my technology; I chose to work on the research question “To what extent do CTS*2010 students think microwave ovens are harmful?” because I can loosely bring it back full circle to the magnetron. That is, the magnetron is the very technology that produces the microwaves, whilst the remaining technologies exist for operational and guiding purposes [(briefly speaking)](https://www.homenish.com/parts-of-a-microwave/). So, by asking about microwave oven habits and familiarity, I can answer this question from the perspective of misunderstanding the function of a magnetron. This is also because I can frame my data visualization around how magnetrons generate microwaves and that those microwaves are the core function of the oven (Zante). Before diving into the analysis, please note that this post will use oven and microwave oven interchangeably and may use “radarange” to refer to microwave oven. Hence, to begin, out of the core questions, the following three will be most important to explore:
-<br>
+
 <li> What do you use a microwave oven for? (Select all that apply) </li>
 <li> Do you think microwave ovens operate by radiation? </li>
 <li> Are you knowledgeable of microwave oven maintenance? (Keeping the container clean, replacing parts, etc.) </li>
-<br>
+
 The first question is to help gather data on radarange habits because how it is used can give an idea of if someone trusts the technology or not. For example, someone who always heats their food on the stove when they have a radarange likely may do so either because it does not do a good enough job or they do not trust it to be safe (Zante). To determine if it is a safety concern is where the next question comes in, where it is assumed that people will respond based on whether they subscribe to the idea that [“radiation = danger”](https://www.codastory.com/disinformation/radiation-fears-dangerous/). As this may not be the case all the time, there are follow-up questions for those who do answer “yes”:
 <figure>
     <img src="/images/q_1.png" alt="Screenshot of a questionnaire condition reading 'If Do you think microwave ovens operate by radiation? Yes Is Selected' after which the conditioned question reads 'Do you feel safe around a microwave oven?' with two answers, yes, or no.">
