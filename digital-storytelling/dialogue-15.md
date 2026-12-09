@@ -47,7 +47,7 @@ layout: page
 
 # The Weary Doors: A Story in Accessibility
 
-Sure, sure. Night!
+Surprisingly fine for now.
 
 <figure>
     <img src="/images/door-illustration.jpg" alt="An illustration of a glowing door above a blue, water-like, scene, all dreamlike in effect.">
@@ -56,4 +56,4 @@ Sure, sure. Night!
     </figcaption>
 </figure>
 
-[Night!]({% link digital-storytelling/end.md %})
+[Better than me for sure.]({% link digital-storytelling/end.md %})

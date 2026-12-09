@@ -56,4 +56,4 @@ Ugh don't even get me started. I am just glad we get fixed in decent time.
     </figcaption>
 </figure>
 
-[Meh. You know, turns out our system isn't even efficient for such high volume of people every day]({% link digital-storytelling/dialogue-5.md %})
+[Meh. You know, turns out our system isn't even efficient for such high volume of people every day.]({% link digital-storytelling/dialogue-5.md %})

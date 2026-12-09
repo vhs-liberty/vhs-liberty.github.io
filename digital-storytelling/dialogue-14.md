@@ -47,7 +47,7 @@ layout: page
 
 # The Weary Doors: A Story in Accessibility
 
-You've been saying that for years.
+Agreed! Anyways. I'm getting tired.
 
 <figure>
     <img src="/images/door-illustration.jpg" alt="An illustration of a glowing door above a blue, water-like, scene, all dreamlike in effect.">
@@ -56,4 +56,4 @@ You've been saying that for years.
     </figcaption>
 </figure>
 
-[A door can dream!]({% link digital-storytelling/dialogue-15.md %})
+[So am I. Your parts are still working, right?]({% link digital-storytelling/dialogue-15.md %})

@@ -56,4 +56,4 @@ Oh?
     </figcaption>
 </figure>
 
-[Yeah turns out there's a better option out there; the motion sensor]({% link digital-storytelling/dialogue-6.md %})
+[Yeah turns out there's a better option out there: the motion sensor.]({% link digital-storytelling/dialogue-6.md %})

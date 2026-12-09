@@ -56,7 +56,7 @@ permalink: /cv/
 
 *Curtain Call Productions - University of Guelph, Guelph, ON*
 
-[**Board Director & Communications Manager](https://www.curtaincallproductions.ca/bod-archive) - 08/2025 – 04/2026**
+**[Board Director & Communications Manager](https://www.curtaincallproductions.ca/bod-archive) - 08/2025 – 04/2026**
 
 - Orchestrated a marketing and outreach campaign over 5-6 months leading to 1,500 total ticket sales out of 2,000 available tickets for 3 days.
 - Managed a team of 7 volunteers by distributing tasks, providing updates at weekly meetings, and supporting where needed.
@@ -76,6 +76,7 @@ permalink: /cv/
 - Developed an understanding of writing in STEM and social sciences to better support first years.
 
 *Culture & Technology Community - University of Guelph, Guelph, ON*
+
 *The English Students Society - University of Guelph, Guelph, ON*
 
 **Social Media Coordinator Executive**

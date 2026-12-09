@@ -47,7 +47,7 @@ layout: page
 
 # The Weary Doors: A Story in Accessibility
 
-Oh my god! I heard of the motion sensor before. The one were you glide your hand by?
+Oh my God! I *have* heard of the motion sensor before. The one where you glide your hand by?
 
 <figure>
     <img src="/images/door-illustration.jpg" alt="An illustration of a glowing door above a blue, water-like, scene, all dreamlike in effect.">
@@ -56,4 +56,4 @@ Oh my god! I heard of the motion sensor before. The one were you glide your hand
     </figcaption>
 </figure>
 
-[Yeah! Hygenic too.]({% link digital-storytelling/dialogue-7.md %})
+[Yeah! Hygienic too.]({% link digital-storytelling/dialogue-7.md %})

@@ -47,7 +47,7 @@ layout: page
 
 # The Weary Doors: A Story in Accessibility
 
-I suppose yeah. At least people are willing to make space when those who need us use us.
+Hmmm. I suppose that is true. Plus less waiting around depending on the direction someone is coming from.
 
 <figure>
     <img src="/images/door-illustration.jpg" alt="An illustration of a glowing door above a blue, water-like, scene, all dreamlike in effect.">
@@ -56,4 +56,4 @@ I suppose yeah. At least people are willing to make space when those who need us
     </figcaption>
 </figure>
 
-[True true. Anyways hopefully tomorrow is better.]({% link digital-storytelling/dialogue-14.md %})
+[Exactly! Though people are generally somewhat receptive of others.]({% link digital-storytelling/dialogue-14.md %})

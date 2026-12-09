@@ -56,4 +56,4 @@ Granted motion sensor or not our DC motors, receivers, and other parts are still
     </figcaption>
 </figure>
 
-[At least less hitting of the button though!]({% link digital-storytelling/dialogue-13.md %})
+[Not really because there is another set of doors being used. Things would most likely work out better than now.]({% link digital-storytelling/dialogue-13.md %})

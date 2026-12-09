@@ -56,4 +56,4 @@ Yeah like we're the only auto-swing doors for such a high traffic building.
     </figcaption>
 </figure>
 
-[Ah yeah true. My receiver is always so worn down at the end of the day]({% link digital-storytelling/dialogue-3.md %})
+[Ah yeah true. My receiver is always so worn down at the end of the day.]({% link digital-storytelling/dialogue-3.md %})

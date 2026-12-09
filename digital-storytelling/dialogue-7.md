@@ -56,4 +56,4 @@ I wish we were like that. Maybe if they install another set on the other end we 
     </figcaption>
 </figure>
 
-[Nah I doubt that'd happen. But having one set of doors for entry and another for exit would probably be useful about now.]({% link digital-storytelling/dialogue-8.md %})
+[Nah I doubt that'd happen. But having one set of doors for entry and another for exit would probably be useful right about now.]({% link digital-storytelling/dialogue-8.md %})

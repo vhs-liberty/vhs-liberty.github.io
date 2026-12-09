@@ -47,7 +47,7 @@ layout: page
 
 # The Weary Doors: A Story in Accessibility
 
-Oh my god yes! Like my DC motor has been breaking so badly.
+Oh my God, yes! Like my DC motor has been breaking so badly.
 
 <figure>
     <img src="/images/door-illustration.jpg" alt="An illustration of a glowing door above a blue, water-like, scene, all dreamlike in effect.">
@@ -56,4 +56,4 @@ Oh my god yes! Like my DC motor has been breaking so badly.
     </figcaption>
 </figure>
 
-[You sure do have power issues. Your time delay is almost always getting stuck]({% link digital-storytelling/dialogue-4.md %})
+[You sure do have power issues. Your time delay is almost always getting stuck.]({% link digital-storytelling/dialogue-4.md %})
