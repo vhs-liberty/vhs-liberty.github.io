@@ -56,7 +56,7 @@ I have in the past used content management systems to make my websites, but I de
 
 **Removing from and keeping .DS_Store out of the git repository:**
 
-- [https://stackoverflow.com/questions/7653483/github-relative-link-in-markdown-file](https://stackoverflow.com/questions/7653483/github-relative-link-in-markdown-file) .
+- [https://apple.stackexchange.com/questions/471585/is-it-dangerous-to-leave-ds-store-files-left-in-git-commit-history](https://apple.stackexchange.com/questions/471585/is-it-dangerous-to-leave-ds-store-files-left-in-git-commit-history) .
 
 **Custom Domain Setup with GitHub**
 
