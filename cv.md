@@ -17,7 +17,9 @@ permalink: /cv/
 ### Education
 
 **University of Guelph - 01/2024 – 04/2027**
-- Dean's Honours List Ongoing | CFRU Scholarship | International Undergraduate Scholarship.
+- Dean's Honours List Ongoing.
+- CFRU Scholarship.
+- International Undergraduate Scholarship.
 - Developed a portfolio in Jekyll with Claude AI assistance and using HTML, CSS, Markdown, SEO, and GitHub skills.
 - Synthesized archives of The Provincial Freeman in relation to abolitionist and enslavement narratives to write a presentation and engage in class discussions.
 - Catalogued an object using standard museum practice in ARTH 3620.
