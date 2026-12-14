@@ -57,3 +57,19 @@ I have in the past used content management systems to make my websites, but I de
 **Removing from and keeping .DS_Store out of the git repository:**
 
 - [https://stackoverflow.com/questions/7653483/github-relative-link-in-markdown-file](https://stackoverflow.com/questions/7653483/github-relative-link-in-markdown-file) .
+
+**Custom Domain Setup with GitHub**
+
+- [https://stackoverflow.com/questions/9082499/custom-domain-for-github-project-pages?__cf_chl_tk=CvKqO65-is6B_ehOygavemys6xK_TjNIS3lcQoCeUVBSa8ltBecap4cEgAEixm5TBPAJxfuSC0OBH76NbiWRzf8Gq8-SmBwsjIedMdI_kGBI6veBXjKK-9_kjjYFxcyqCZJWs1iaV9ke8G0FvQDKLg](https://stackoverflow.com/questions/9082499/custom-domain-for-github-project-pages?__cf_chl_tk=CvKqO65-is6B_ehOygavemys6xK_TjNIS3lcQoCeUVBSa8ltBecap4cEgAEixm5TBPAJxfuSC0OBH76NbiWRzf8Gq8-SmBwsjIedMdI_kGBI6veBXjKK-9_kjjYFxcyqCZJWs1iaV9ke8G0FvQDKLg) .
+
+- [https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/about-custom-domains-and-github-pages](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/about-custom-domains-and-github-pages) .
+
+- [https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/managing-a-custom-domain-for-your-github-pages-site](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/managing-a-custom-domain-for-your-github-pages-site) .
+
+- [https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/verifying-your-custom-domain-for-github-pages](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/verifying-your-custom-domain-for-github-pages) .
+
+- [https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/troubleshooting-custom-domains-and-github-pages](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/troubleshooting-custom-domains-and-github-pages) .
+
+**SEO with GitHub**
+
+- [https://vdaubry.github.io/2014/10/21/SEO-for-your-Jekyll-blog/](https://vdaubry.github.io/2014/10/21/SEO-for-your-Jekyll-blog/) .
