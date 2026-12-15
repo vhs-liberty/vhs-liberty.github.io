@@ -1,12 +1,12 @@
 ---
 layout: page
-title: Writings
-permalink: /writings/
+title: Essays
+permalink: /essays/
 ---
 
 <p>{{ page.description }}</p>
 
-{% assign projects_by_section = site["writings"] | group_by: "section" %}
+{% assign projects_by_section = site["essays"] | group_by: "section" %}
 {% for section in projects_by_section %}
   <h2>{{ section.name }}</h2>
   <p>{{ site.data.sections[section.name] }}</p>

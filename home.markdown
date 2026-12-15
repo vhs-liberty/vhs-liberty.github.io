@@ -11,7 +11,7 @@ I am an undergraduate student at the University of Guelph pursuing a Bachelor of
 
 *Please note that the definition of digital humanities is debated, so the definition I give here is my own interpretation.*
 
-I have developed a passion for essay writing during the course of my undergraduate study, and I have a sample of my best work viewable here in [Writings]({% link writings.html %}). 
+I have developed a passion for essay writing during the course of my undergraduate study, and I have a sample of my best work viewable here in [Essays]({% link essays.html %}). 
 
 ### My research interests developed from the readings of the varying courses I had the opportunity to take and are:
 

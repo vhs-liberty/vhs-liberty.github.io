@@ -28,17 +28,18 @@ linkedin_username: amir-benkelai-3867362aa
 github_username:  vhs-liberty
 
 collections:
-  writings:
+  essays:
     output: true
-    permalink: /writings/:path/
+    permalink: /essays/:path/
   digital-humanities:
     output: true
     permalink: /digital-humanities/:path/
 
 header_pages:
-  - writings.html
+  - essays.html
   - digital-humanities.html
   - graphic-design.md
+  - the-archive-to-treason.md
   - cv.md
   - about-this-site.md
 
