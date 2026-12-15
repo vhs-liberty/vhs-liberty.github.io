@@ -13,7 +13,7 @@ permalink: /the-archive-to-treason/
 
 The Archive to Treason is a short hour-long fictional audio drama following the efforts of the renowned archivist Dr. Cecil Pistoff in collecting incriminating evidence on a group called the Republic Woronians for the NSS. In the process, he is to explain how audio and web archiving works, as the NSS, who hired him, are looking to expand on their own archive. But as he works, something goes array, and a decision must be made.
 
-*Scriptwriting, audio editing, audio engineering, recording, and directing all by Amir Benkelai.*
+*v.h. is an alias I use for my artistic projects.*
 
 ### About this Project
 
