@@ -30,7 +30,12 @@ Part of the [CTS 3030](https://www.amirbenkelai.com/digital-humanities/) summer 
 
 <!--Source: https://gist.github.com/roachhd/4403507b13dc65dee075 -->
 
-[Access the Transcript PDF]({{ site.url }}/archive-to-treason/at-transcript.pdf)
+
+<!-- Source - https://stackoverflow.com/a/66942448
+Posted by Sara Herbstreit, modified by community. See post 'Timeline' for change history
+Retrieved 2026-12-15, License - CC BY-SA 4.0 -->
+
+<object data="{{ site.url }}{{ site.baseurl }}/archive-to-treason/at-transcript.pdf" width="1000" height="1000" type="application/pdf"></object>
 
 ### Sound Effects & Music Credits
 
